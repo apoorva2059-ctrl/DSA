@@ -9,6 +9,7 @@
 | [0674-longest-continuous-increasing-subsequence](https://github.com/apoorva2059-ctrl/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0724-find-pivot-index](https://github.com/apoorva2059-ctrl/DSA/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
@@ -55,6 +56,7 @@
 | [0005-longest-palindromic-substring](https://github.com/apoorva2059-ctrl/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0443-string-compression](https://github.com/apoorva2059-ctrl/DSA/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/apoorva2059-ctrl/DSA/tree/master/0696-count-binary-substrings) |
+| [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -66,6 +68,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
@@ -115,4 +118,9 @@
 |  |
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0766-toeplitz-matrix) |
+| [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 <!---LeetCode Topics End-->
