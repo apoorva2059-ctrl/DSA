@@ -20,6 +20,7 @@
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/apoorva2059-ctrl/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/apoorva2059-ctrl/DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/apoorva2059-ctrl/DSA/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1748-sum-of-unique-elements](https://github.com/apoorva2059-ctrl/DSA/tree/master/1748-sum-of-unique-elements) |
 | [1800-maximum-ascending-subarray-sum](https://github.com/apoorva2059-ctrl/DSA/tree/master/1800-maximum-ascending-subarray-sum) |
@@ -94,6 +95,7 @@
 | [0922-sort-array-by-parity-ii](https://github.com/apoorva2059-ctrl/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/apoorva2059-ctrl/DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
 ## Counting Sort
 |  |
@@ -129,6 +131,7 @@
 | ------- |
 | [0766-toeplitz-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -139,4 +142,9 @@
 | [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
 | [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
