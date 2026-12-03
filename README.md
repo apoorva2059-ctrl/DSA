@@ -6,6 +6,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
+| [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/apoorva2059-ctrl/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
@@ -51,12 +52,14 @@
 |  |
 | ------- |
 | [0205-isomorphic-strings](https://github.com/apoorva2059-ctrl/DSA/tree/master/0205-isomorphic-strings) |
+| [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
 | [1748-sum-of-unique-elements](https://github.com/apoorva2059-ctrl/DSA/tree/master/1748-sum-of-unique-elements) |
 ## Two Pointers
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/apoorva2059-ctrl/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/apoorva2059-ctrl/DSA/tree/master/0443-string-compression) |
 | [0696-count-binary-substrings](https://github.com/apoorva2059-ctrl/DSA/tree/master/0696-count-binary-substrings) |
 | [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
@@ -84,6 +87,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
@@ -130,5 +134,6 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
+| [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
