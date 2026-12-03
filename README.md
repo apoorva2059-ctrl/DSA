@@ -10,6 +10,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/apoorva2059-ctrl/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
+| [0682-baseball-game](https://github.com/apoorva2059-ctrl/DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/apoorva2059-ctrl/DSA/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0766-toeplitz-matrix) |
@@ -78,10 +79,12 @@
 | [0225-implement-stack-using-queues](https://github.com/apoorva2059-ctrl/DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/apoorva2059-ctrl/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/apoorva2059-ctrl/DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/apoorva2059-ctrl/DSA/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
