@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0014-longest-common-prefix) |
+| [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
 | [0674-longest-continuous-increasing-subsequence](https://github.com/apoorva2059-ctrl/DSA/tree/master/0674-longest-continuous-increasing-subsequence) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
@@ -127,5 +128,6 @@
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
