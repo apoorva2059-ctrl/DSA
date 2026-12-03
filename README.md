@@ -40,6 +40,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/apoorva2059-ctrl/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0014-longest-common-prefix) |
+| [0020-valid-parentheses](https://github.com/apoorva2059-ctrl/DSA/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/apoorva2059-ctrl/DSA/tree/master/0205-isomorphic-strings) |
 | [0443-string-compression](https://github.com/apoorva2059-ctrl/DSA/tree/master/0443-string-compression) |
 | [0520-detect-capital](https://github.com/apoorva2059-ctrl/DSA/tree/master/0520-detect-capital) |
@@ -73,6 +74,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/apoorva2059-ctrl/DSA/tree/master/0020-valid-parentheses) |
 | [0496-next-greater-element-i](https://github.com/apoorva2059-ctrl/DSA/tree/master/0496-next-greater-element-i) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 ## Simulation
@@ -154,4 +156,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/apoorva2059-ctrl/DSA/tree/master/0278-first-bad-version) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/apoorva2059-ctrl/DSA/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
