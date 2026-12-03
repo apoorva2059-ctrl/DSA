@@ -14,6 +14,7 @@
 | [0766-toeplitz-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/apoorva2059-ctrl/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0941-valid-mountain-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
@@ -65,6 +66,7 @@
 | [0832-flipping-an-image](https://github.com/apoorva2059-ctrl/DSA/tree/master/0832-flipping-an-image) |
 | [0844-backspace-string-compare](https://github.com/apoorva2059-ctrl/DSA/tree/master/0844-backspace-string-compare) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/apoorva2059-ctrl/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Stack
 |  |
@@ -89,6 +91,7 @@
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/apoorva2059-ctrl/DSA/tree/master/0905-sort-array-by-parity) |
+| [0922-sort-array-by-parity-ii](https://github.com/apoorva2059-ctrl/DSA/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/apoorva2059-ctrl/DSA/tree/master/1051-height-checker) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/apoorva2059-ctrl/DSA/tree/master/1913-maximum-product-difference-between-two-pairs) |
