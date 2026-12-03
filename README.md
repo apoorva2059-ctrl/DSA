@@ -142,6 +142,7 @@
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/apoorva2059-ctrl/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/apoorva2059-ctrl/DSA/tree/master/0035-search-insert-position) |
+| [0278-first-bad-version](https://github.com/apoorva2059-ctrl/DSA/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/apoorva2059-ctrl/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0704-binary-search](https://github.com/apoorva2059-ctrl/DSA/tree/master/0704-binary-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -149,4 +150,8 @@
 |  |
 | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/apoorva2059-ctrl/DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/apoorva2059-ctrl/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
